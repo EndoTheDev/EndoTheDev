@@ -4,7 +4,7 @@ Self-taught developer building tools around local AI and LLMs. Based in Pattaya.
 
 ## Projects
 
-- **[Awesome-Ollama](https://github.com/EndoTheDev/Awesome-Ollama)** (490⭐): curated list of Ollama UIs, frameworks, libraries, and resources
+- **[Awesome-Ollama](https://github.com/EndoTheDev/Awesome-Ollama)** (500+⭐): curated list of Ollama UIs, frameworks, libraries, and resources
 - **[OMeter](https://github.com/EndoTheDev/OMeter)** (Python): benchmark and compare Ollama models across local and cloud endpoints
 - **[OllaMoMa-v2](https://github.com/EndoTheDev/OllaMoMa-v2)** (Vue/Nuxt): web interface for Ollama with themes and model management
 - **[omega](https://github.com/EndoTheDev/omega)** (Go): terminal AI coding agent with session tree, compaction, and tools
